@@ -1,0 +1,14 @@
+D:\Dalia .Net Developer\DEPI\C#\SheetOne\SheetOne\bin\Debug\net8.0\SheetOne.exe
+D:\Dalia .Net Developer\DEPI\C#\SheetOne\SheetOne\bin\Debug\net8.0\SheetOne.deps.json
+D:\Dalia .Net Developer\DEPI\C#\SheetOne\SheetOne\bin\Debug\net8.0\SheetOne.runtimeconfig.json
+D:\Dalia .Net Developer\DEPI\C#\SheetOne\SheetOne\bin\Debug\net8.0\SheetOne.dll
+D:\Dalia .Net Developer\DEPI\C#\SheetOne\SheetOne\bin\Debug\net8.0\SheetOne.pdb
+D:\Dalia .Net Developer\DEPI\C#\SheetOne\SheetOne\obj\Debug\net8.0\SheetOne.GeneratedMSBuildEditorConfig.editorconfig
+D:\Dalia .Net Developer\DEPI\C#\SheetOne\SheetOne\obj\Debug\net8.0\SheetOne.AssemblyInfoInputs.cache
+D:\Dalia .Net Developer\DEPI\C#\SheetOne\SheetOne\obj\Debug\net8.0\SheetOne.AssemblyInfo.cs
+D:\Dalia .Net Developer\DEPI\C#\SheetOne\SheetOne\obj\Debug\net8.0\SheetOne.csproj.CoreCompileInputs.cache
+D:\Dalia .Net Developer\DEPI\C#\SheetOne\SheetOne\obj\Debug\net8.0\SheetOne.dll
+D:\Dalia .Net Developer\DEPI\C#\SheetOne\SheetOne\obj\Debug\net8.0\refint\SheetOne.dll
+D:\Dalia .Net Developer\DEPI\C#\SheetOne\SheetOne\obj\Debug\net8.0\SheetOne.pdb
+D:\Dalia .Net Developer\DEPI\C#\SheetOne\SheetOne\obj\Debug\net8.0\SheetOne.genruntimeconfig.cache
+D:\Dalia .Net Developer\DEPI\C#\SheetOne\SheetOne\obj\Debug\net8.0\ref\SheetOne.dll
